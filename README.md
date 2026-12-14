@@ -26,6 +26,8 @@
 3. 先阅读模块的功能边界和数据模型，再选择对应语言示例。
 4. 使用本机合法 ASX 安装附带的 DLL、许可证和测试数据运行示例。
 
+需要定位官方项目、脚本及配套数据时，参见 [ASX 18.5 官方示例导航与版本对照](official-examples/README.md)。
+
 ## 面向编码智能体的 Skill
 
 - [ASX 总入口 Skill](skills/artemis-asx/SKILL.md) 根据任务选择 ASX 模块，并指导跨模块工作流。
